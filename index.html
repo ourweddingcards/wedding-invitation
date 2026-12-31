@@ -18,7 +18,8 @@ body.locked{overflow:hidden;height:100vh}
 body.mr{line-height:1.6}
 button,a{font:inherit}
 a{color:inherit}
-.disp{font-family:"Poppins","Noto Serif Devanagari",serif}
+.disp{font-family:"Poppins",sans-serif}
+body.mr .disp{font-family:"Noto Serif Devanagari",serif}
 .lang{position:fixed;right:14px;top:calc(12px + env(safe-area-inset-top));z-index:40;border:1px solid var(--sage);border-radius:30px;background:rgba(8,42,52,.86);color:var(--sun);padding:8px 15px;font-size:14px;backdrop-filter:blur(10px);cursor:pointer}
 .opening{position:fixed;inset:0;z-index:35;display:grid;place-items:center;padding:24px;background:var(--ink);background-image:radial-gradient(rgba(169,212,193,.15) 1px,transparent 1.2px);background-size:26px 26px;transition:opacity .9s ease,visibility .9s ease}
 .opening.closed{opacity:0;visibility:hidden;pointer-events:none}
@@ -42,7 +43,8 @@ a{color:inherit}
 @keyframes slowzoom{to{transform:scale(1.08)}}
 .invite-line{margin:35px 0 8px;color:var(--sage);font-size:15px;letter-spacing:2px}
 .hero h1{margin:8px 0 10px;color:var(--sun);font-size:clamp(40px,9vw,66px);line-height:1.28;font-weight:500;overflow-wrap:anywhere}
-.hero h1 span{display:block;font-family:"Fraunces",serif;font-size:.52em;font-style:italic;color:var(--rose);margin:5px 0}.hero h1 .couple-name{font-family:"Yatra One","Noto Serif Devanagari",serif;font-size:1em;font-style:normal;color:var(--sun);margin:0}
+.hero h1 span{display:block;font-family:"Fraunces",serif;font-size:.52em;font-style:italic;color:var(--rose);margin:5px 0}.hero h1 .couple-name{font-family:"Fraunces","Noto Serif Devanagari",serif;font-size:1em;}
+body.mr .hero h1 .couple-name{font-family:"Noto Serif Devanagari",serif;font-style:normal;color:var(--sun);margin:0}
 .hero-sub{max-width:410px;margin:14px auto 0;color:var(--ivory);font-size:17px;line-height:1.8}
 .heartline{color:var(--rose);letter-spacing:10px;margin:20px 0}
 .datebox{display:flex;align-items:center;justify-content:center;gap:18px;margin:28px auto 0;color:var(--ivory)}
