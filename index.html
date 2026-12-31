@@ -83,7 +83,22 @@ body.mr .hero h1 .couple-name{font-family:"Noto Serif Devanagari",serif;font-sty
 .footer{text-align:center;margin-top:60px;padding:30px 0 8px;border-top:1px solid var(--line)}
 .footer .names{font-size:30px;color:var(--sun)}
 .footer p{font-size:14px;color:var(--sage);margin:8px 0}
-.credit{font:11px "Fraunces",serif;color:#91aaa0;letter-spacing:1px;margin-top:25px}
+.credit{font:11px "Fraunces",serif;color:#91aaa0;letter-spacing:1px;margin-top:25px} .developer-credit {
+  font: 12px "Fraunces", serif;
+  color: var(--sage);
+  margin-top: 10px;
+  letter-spacing: .3px;
+}
+
+.developer-credit a {
+  color: var(--sun);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.developer-credit a:hover {
+  text-decoration: underline;
+}
 .petal{position:fixed;z-index:8;top:-24px;left:var(--left);width:10px;height:14px;border-radius:70% 0 70% 0;background:var(--petal);opacity:.85;pointer-events:none;animation:fall var(--dur) linear var(--delay) infinite}
 @keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(560deg);opacity:.1}}
 .fade{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
