@@ -72,7 +72,7 @@ a{color:inherit}
 .polaroid p{margin:0;padding:12px 4px 14px;text-align:center;font-size:17px;font-style:italic}
 .polaroid:hover{transform:rotate(0) translateY(-4px)}
 .venue-card{overflow:hidden;border-radius:24px;background:var(--ivory);color:var(--ink);box-shadow:var(--shadow);transform:rotate(-.6deg);margin-top:24px}
-.venue-art{height:155px;background:linear-gradient(135deg,#164a56,#0b303b);display:grid;place-items:center;color:var(--sun);font-size:48px;position:relative}
+.venue-art{height:220px;background:#dce5df;position:relative;overflow:hidden}.venue-art iframe{display:block;width:100%;height:100%;border:0}.venue-art .map-preview-label{position:absolute;left:12px;bottom:12px;padding:7px 12px;border-radius:20px;background:rgba(8,42,52,.88);color:var(--ivory);font:13px 'Noto Serif Devanagari',serif;box-shadow:0 3px 12px #0004}
 .venue-art:before{content:"";position:absolute;inset:12px;border:1px solid #f4bd5177;border-radius:16px}
 .venue-info{padding:22px 18px 25px}
 .venue-info h3{font-size:29px;font-weight:500;margin:0 0 5px}
@@ -150,8 +150,17 @@ a{color:inherit}
     <div class="kicker" data-en="We look forward to seeing you" data-mr="आपल्या उपस्थितीची आतुरतेने वाट पाहत आहोत">आपल्या उपस्थितीची आतुरतेने वाट पाहत आहोत</div>
     <h2 class="disp" data-en="Wedding venue" data-mr="विवाहस्थळ">विवाहस्थळ</h2>
     <div class="venue-card">
-      <div class="venue-art">✿</div>
-      <div class="venue-info"><h3 class="disp" data-en="Shreerang Mangal Karyalay" data-mr="श्रीरंग मंगल कार्यालय">श्रीरंग मंगल कार्यालय</h3><p data-en="Wedding venue" data-mr="शुभविवाह स्थळ">शुभविवाह स्थळ</p><p data-en="Sunday, 24 January 2027 · Wedding at 4:20 PM" data-mr="रविवार, २४ जानेवारी २०२७ · शुभविवाह दुपारी ४:२० वा.">रविवार, २४ जानेवारी २०२७ · शुभविवाह दुपारी ४:२० वा.</p><a class="btn" href="https://share.google/qbWuuTKQAT3wmiBtp" target="_blank" rel="noopener" data-en="Get directions on Google Maps" data-mr="गुगल मॅप्सवर स्थळ पहा">गुगल मॅप्सवर स्थळ पहा</a></div>
+      <div class="venue-art">
+        <iframe
+          title="श्रीरंग मंगल कार्यालय परिसराचा नकाशा"
+          src="https://www.google.com/maps?q=Shreerang%20Mangal%20Karyalay&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+        <span class="map-preview-label">श्रीरंग मंगल कार्यालय · नकाशा</span>
+      </div>
+      <div class="venue-info"><h3 class="disp" data-en="Shreerang Mangal Karyalay" data-mr="श्रीरंग मंगल कार्यालय">श्रीरंग मंगल कार्यालय</h3><p data-en="Wedding venue" data-mr="शुभविवाह स्थळ">शुभविवाह स्थळ</p><p data-en="Sunday, 24 January 2027 · Wedding at 4:20 PM" data-mr="रविवार, २४ जानेवारी २०२७ · शुभविवाह दुपारी ४:२० वा.">रविवार, २४ जानेवारी २०२७ · शुभविवाह दुपारी ४:२० वा.</p><a class="btn" href="https://maps.app.goo.gl/xkN7j91wFJsRyVRp9" target="_blank" rel="noopener" data-en="Get directions on Google Maps" data-mr="गुगल मॅप्सवर स्थळ पहा">गुगल मॅप्सवर स्थळ पहा</a></div>
     </div>
   </section>
 
